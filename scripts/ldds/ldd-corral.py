@@ -56,7 +56,7 @@ LDD_FILES_THAT_MATTER = ['xsd', 'sch', 'xml', 'json', 'zip']
 ISSUES_URL = "https://github.com/pds-data-dictionaries/PDS4-LDD-Issue-Repo/issues"
 
 # WebHelp absolute path from PDS domain for each namespace's specification of classes or attributes
-WEBHELP_PATH = "/datastandards/documents/dd/v1/PDS4_PDS_DD_{}/webhelp/all/#ch{}.html"
+WEBHELP_PATH = "/datastandards/documents/dd/v1/PDS4_PDS_DD_{}/#ch{}.html"
 # Simplified text for WebHelp link
 WEBHELP_LINK_TEXT = "PDS4 {}({}) WebHelp#ch{}"
 
